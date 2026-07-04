@@ -1,0 +1,570 @@
+.home-main-wrap {
+	max-width: 1280px;
+	margin: 0 auto;
+	padding: 0 20px;
+}
+
+.home-search-band {
+	width: 100%;
+	background: #e8f4fd;
+	padding: 0;
+	margin: 0;
+}
+
+.home-main-wrap-band {
+	padding-top: 18px;
+	padding-bottom: 18px;
+}
+
+.home-main-wrap-content {
+	margin-top: 24px;
+	margin-bottom: 44px;
+}
+
+.home-search-panel {
+	background: transparent;
+	border-radius: 12px;
+	padding: 4px 0;
+	margin-bottom: 0;
+}
+
+.home-search-panel h1 {
+	margin: 0 0 14px 0;
+	color: #171c28;
+	font-size: 34px;
+	line-height: 1.08;
+	font-weight: 700;
+}
+
+.home-search-tabs {
+	display: flex;
+	gap: 10px;
+	margin-bottom: 20px;
+}
+
+.home-search-tabs button {
+	border: 1px solid #d8dde4;
+	border-radius: 999px;
+	background: #ffffff;
+	color: #141924;
+	font-size: 18px;
+	line-height: 1;
+	padding: 16px 22px;
+	cursor: pointer;
+}
+
+.home-search-tabs button.is-active {
+	background: #1f232d;
+	color: #ffffff;
+	border-color: #1f232d;
+}
+
+.home-select-grid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 14px;
+}
+
+.home-select-field {
+	min-height: 58px;
+	border: 1px solid #d7dbe2;
+	background: #ffffff;
+	border-radius: 10px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0 16px;
+	cursor: pointer;
+	position: relative;
+}
+
+.home-select-field.has-label {
+	align-items: flex-end;
+	padding-top: 16px;
+	padding-bottom: 10px;
+}
+
+.home-field-label {
+	position: absolute;
+	top: -11px;
+	left: 14px;
+	background: #ffffff;
+	color: #9aa2b0;
+	font-size: 14px;
+	line-height: 1;
+	padding: 0 6px;
+	font-weight: 700;
+}
+
+.home-field-value {
+	color: #4f5968;
+	font-size: 18px;
+	line-height: 1;
+}
+
+.home-select-field img {
+	width: 20px;
+	height: 20px;
+	opacity: 0.6;
+}
+
+.home-search-actions {
+	display: flex;
+	gap: 14px;
+	margin-top: 20px;
+}
+
+.home-search-btn,
+.home-advanced-btn {
+	min-width: 220px;
+	min-height: 52px;
+	border-radius: 999px;
+	font-size: 17px;
+	line-height: 1;
+	cursor: pointer;
+	font-weight: 700;
+}
+
+.home-search-btn {
+	border: 1px solid #d93636;
+	background: #d93636;
+	color: #ffffff;
+}
+
+.home-advanced-btn {
+	border: 3px solid #1d222d;
+	background: #ffffff;
+	color: #1d222d;
+}
+
+.home-carousel-section {
+	margin-bottom: 26px;
+}
+
+.home-carousel-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 16px;
+}
+
+.home-carousel-head h2 {
+	margin: 0;
+	font-size: 34px;
+	line-height: 1.1;
+	color: #141924;
+	font-weight: 700;
+}
+
+.home-carousel-controls {
+	display: flex;
+	gap: 14px;
+}
+
+.home-carousel-arrow {
+	width: 54px;
+	height: 54px;
+	border-radius: 50%;
+	border: 2px solid #1d222d;
+	background: #ffffff;
+	color: #1d222d;
+	font-size: 38px;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.home-carousel-arrow:disabled {
+	border-color: #b8bcc4;
+	color: #b8bcc4;
+	cursor: not-allowed;
+}
+
+.home-carousel-viewport {
+	overflow-x: auto;
+	scrollbar-width: none;
+	-ms-overflow-style: none;
+}
+
+.home-carousel-viewport::-webkit-scrollbar {
+	display: none;
+}
+
+.home-carousel-track {
+	display: flex;
+	gap: 18px;
+	width: max-content;
+	min-width: 100%;
+}
+
+.home-brand-card,
+.home-news-card {
+	background: #ffffff;
+	border: 1px solid #e7e8ec;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(22, 36, 62, 0.05);
+}
+
+.home-brand-card {
+	width: 390px;
+	min-height: 106px;
+	display: grid;
+	grid-template-columns: 50px 1fr auto;
+	align-items: center;
+	gap: 12px;
+	padding: 14px;
+}
+
+.home-brand-card img {
+	width: 38px;
+	height: 38px;
+	object-fit: contain;
+	opacity: 0.55;
+}
+
+.home-brand-card h3 {
+	margin: 0 0 4px 0;
+	font-size: 18px;
+	line-height: 1.1;
+	color: #2b2f38;
+}
+
+.home-brand-card p {
+	margin: 0;
+	font-size: 14px;
+	line-height: 1.15;
+	color: #4d5565;
+}
+
+.home-count-pill {
+	background: #e4554b;
+	color: #ffffff;
+	border-radius: 999px;
+	padding: 5px 10px;
+	font-size: 14px;
+	line-height: 1;
+	font-weight: 700;
+}
+
+.home-video-item {
+	width: 118px;
+	text-align: center;
+}
+
+.home-video-ring {
+	width: 102px;
+	height: 102px;
+	margin: 0 auto 12px auto;
+	border-radius: 50%;
+	padding: 3px;
+	background: linear-gradient(145deg, #ff5ba6 0%, #af57ff 55%, #5f8bff 100%);
+}
+
+.home-video-ring img {
+	width: 100%;
+	height: 100%;
+	border-radius: 50%;
+	object-fit: cover;
+	border: 3px solid #ffffff;
+}
+
+.home-video-item h3 {
+	margin: 0;
+	font-size: 15px;
+	line-height: 1.1;
+	font-weight: 700;
+	color: #232833;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.home-news-card {
+	width: 520px;
+	min-height: 150px;
+	display: grid;
+	grid-template-columns: 112px 1fr;
+	gap: 14px;
+	align-items: center;
+	padding: 14px;
+}
+
+.home-news-card img {
+	width: 96px;
+	height: 96px;
+	object-fit: contain;
+	border-radius: 50%;
+	background: #f4f7fa;
+}
+
+.home-news-card h3 {
+	margin: 0 0 8px 0;
+	font-size: 20px;
+	line-height: 1.1;
+	color: #242831;
+}
+
+.home-news-card p {
+	margin: 0;
+	font-size: 14px;
+	line-height: 1.2;
+	color: #303641;
+}
+
+@media (max-width: 1600px) {
+	.home-search-panel h1,
+	.home-carousel-head h2 {
+		font-size: 34px;
+	}
+
+	.home-search-tabs button {
+		font-size: 17px;
+		padding: 12px 18px;
+	}
+
+	.home-field-value {
+		font-size: 18px;
+	}
+
+	.home-search-btn,
+	.home-advanced-btn {
+		min-width: 220px;
+		min-height: 52px;
+		font-size: 17px;
+	}
+
+	.home-carousel-arrow {
+		width: 54px;
+		height: 54px;
+		font-size: 38px;
+	}
+
+	.home-brand-card h3 {
+		font-size: 18px;
+	}
+
+	.home-brand-card p {
+		font-size: 14px;
+	}
+
+	.home-count-pill {
+		font-size: 13px;
+		padding: 5px 10px;
+	}
+
+	.home-video-item h3 {
+		font-size: 14px;
+	}
+
+	.home-news-card h3 {
+		font-size: 19px;
+	}
+
+	.home-news-card p {
+		font-size: 14px;
+	}
+}
+
+@media (max-width: 1100px) {
+	.home-select-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.home-search-actions {
+		flex-direction: column;
+	}
+
+	.home-search-btn,
+	.home-advanced-btn {
+		width: 100%;
+	}
+}
+
+@media (max-width: 760px) {
+	.home-main-wrap {
+		padding: 0 12px;
+	}
+
+	.home-main-wrap-band {
+		padding-top: 12px;
+		padding-bottom: 12px;
+	}
+
+	.home-search-panel {
+		padding: 4px 0;
+	}
+
+	.home-search-panel h1,
+	.home-carousel-head h2 {
+		font-size: 28px;
+	}
+
+	.home-search-tabs {
+		flex-wrap: wrap;
+	}
+
+	.home-search-tabs button {
+		font-size: 18px;
+		padding: 10px 14px;
+	}
+
+	.home-select-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.home-field-value {
+		font-size: 24px;
+	}
+
+	.home-carousel-arrow {
+		width: 46px;
+		height: 46px;
+		font-size: 34px;
+	}
+
+	.home-brand-card,
+	.home-news-card {
+		width: min(88vw, 420px);
+	}
+
+	.home-brand-card h3 {
+		font-size: 24px;
+	}
+
+	.home-brand-card p,
+	.home-video-item h3 {
+		font-size: 18px;
+	}
+
+	.home-news-card {
+		grid-template-columns: 90px 1fr;
+		min-height: 136px;
+		gap: 12px;
+	}
+
+	.home-news-card img {
+		width: 86px;
+		height: 86px;
+	}
+
+	.home-news-card h3 {
+		font-size: 24px;
+		margin-bottom: 4px;
+	}
+
+	.home-news-card p {
+		font-size: 20px;
+	}
+
+	.home-search-btn,
+	.home-advanced-btn {
+		min-height: 52px;
+		font-size: 24px;
+		min-width: 0;
+	}
+}
+
+/* ==========================================================================
+   СЕКЦІЯ КАРТОК АВТОМОБІЛІВ (ПО 3 В РЯД)
+   ========================================================================== */
+.home-cars-section {
+    margin-top: 40px;
+    margin-bottom: 26px;
+}
+
+.home-cars-head {
+    margin-bottom: 20px;
+}
+
+.home-cars-head h2 {
+    font-size: 34px;
+    font-weight: 700;
+    color: #141924;
+    margin: 0;
+}
+
+/* Сітка: 3 рівні колонки, які автоматично перебудовуються */
+.home-cars-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.home-car-card {
+    background: #ffffff;
+    border: 1px solid #e7e8ec;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(22, 36, 62, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.home-car-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(22, 36, 62, 0.1);
+}
+
+.home-car-image {
+    width: 100%;
+    height: 220px;
+    background: #f4f7fa;
+    overflow: hidden;
+}
+
+.home-car-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.home-car-info {
+    padding: 16px;
+    text-align: left;
+}
+
+.home-car-title {
+    margin: 0 0 8px 0;
+    font-size: 20px;
+    font-weight: 700;
+    color: #242831;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.home-car-price {
+    margin: 0 0 8px 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: #db3434; /* Зелений або червоний акцент для ціни */
+}
+
+.home-car-meta {
+    margin: 0;
+    font-size: 14px;
+    color: #6c7584;
+}
+
+.home-no-cars {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #9aa2b0;
+    padding: 40px 0;
+    font-size: 16px;
+}
+
+/* Адаптивність для мобільних пристроїв */
+@media (max-width: 960px) {
+    .home-cars-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)); /* 2 в ряд на планшетах */
+        gap: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+    .home-cars-grid {
+        grid-template-columns: 1fr; /* 1 в ряд на смартфонах */
+    }
+    .home-car-image {
+        height: 200px;
+    }
+}

@@ -1,0 +1,266 @@
+{% extends 'auto_ria_1/home/base.html' %}
+
+{% load socialaccount %}
+
+
+{% load static %}
+
+{% block title %}AUTO.RIA™ — Особистий кабінет{% endblock %}
+
+{% block header %}
+    {% include 'auto_ria_1/profile/top_mini_header.html' %}
+    {% include 'auto_ria_1/profile/header_profile.html' %}
+{% endblock %}
+
+{% block content %}
+<div class="profile-page auth-page-variant">
+    <div class="profile-container">
+        <div class="profile-image">
+            <img src="{% static 'auto_ria_1/images/profile/profile_reviews.svg' %}" alt="Profile Illustration">
+        </div>
+
+        <aside class="login-panel">
+            <div id="login-window">
+                <h2 class="login-title"><span class="lt-normal">Вхід на сайт</span> <span class="lt-brand">AUTO.RIA</span></h2>
+
+                <div class="social-buttons">
+                    <a href="{% provider_login_url 'google' %}" class="social-btn google">
+                        <img src="{% static 'auto_ria_1/images/profile/google-svgrepo-com.svg' %}" alt="Google" />
+                        <span>Увійти через Google</span>
+                    </a>
+                    <a href="#" class="social-btn telegram">
+                        <img src="{% static 'auto_ria_1/images/profile/telegram-logo-svgrepo-com.svg' %}" alt="Telegram" />
+                        <span>Увійти через Telegram</span>
+                    </a>
+                    <a href="#" class="social-btn diia">
+                        <img src="{% static 'auto_ria_1/images/profile/Дія (Solid).svg' %}" alt="Дія" />
+                        <span>Увійти через Дія</span>
+                    </a>
+                </div>
+
+                <div class="divider">Або</div>
+
+                <form class="login-form">
+                    <div class="field-with-icon input-with-icon">
+                        <input type="text" placeholder="Телефон або e-mail" id="id_login">
+                        <div class="info-icon-wrapper">
+                            <img src="{% static 'auto_ria_1/images/profile/info.svg' %}" alt="info" class="info-icon">
+                            <div class="info-tooltip">Введіть номер у форматі +380XXXXXXXXX або email (наприклад user@example.com)</div>
+                        </div>
+                    </div>
+
+                    <div class="field-with-icon password-wrapper">
+                        <input type="password" placeholder="Пароль" id="id_password">
+                        <img src="{% static 'auto_ria_1/images/profile/hide.svg' %}" alt="toggle password visibility" id="eye-icon" class="eye-icon" role="button" aria-pressed="false" tabindex="0">
+                    </div>
+
+                    <div class="remember-row">
+                        <label class="remember-label"><input type="checkbox" name="remember" id="id_remember"> Запамʼятати мене</label>
+                        <a href="#" class="forgot-link">Забули пароль?</a>
+                    </div>
+                    <button class="btn-primary">Увійти</button>
+                </form>
+
+                <p class="register-link" id="go-to-register-btn" style="cursor: pointer;">Зареєструватися на AUTO.RIA</p>
+                
+                <div class="support-block">
+                    <p class="support-title">Виникли питання?</p>
+                    <p class="support-subtitle">Служба турботи про користувачів:</p>
+                    <div class="support-phones">
+                        <img src="{% static 'auto_ria_1/images/profile/smartphone.svg' %}" alt="phone" class="phone-icon">
+                        <span>(067) 431-82-29, (093) 170-77-40,<br>(050) 416-86-88, 0-800-21-00-12,<br>(0432) 503-100</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="register-window" class="hidden">
+                <h2 class="login-title"><span class="lt-normal">Реєстрація на сайті</span> <span class="lt-brand" style="color: #db5c4c; font-weight: 700;">AUTO.RIA</span></h2>
+                
+                <form id="register-form" method="post" style="margin-top: 20px;">
+                    <div class="field-with-icon">
+                        <input type="text" name="first_name" placeholder="Ім'я" required>
+                    </div>
+
+                    <div class="field-with-icon">
+                        <input type="text" name="last_name" placeholder="Прізвище" required>
+                    </div>
+
+                    <div class="field-with-icon input-with-icon">
+                        <input type="text" name="email_phone" placeholder="Телефон або e-mail" required>
+                        <div class="info-icon-wrapper">
+                            <img src="{% static 'auto_ria_1/images/profile/question-mark.svg' %}" alt="info" class="info-icon">
+                            <div class="info-tooltip">
+                                <strong>Для номера телефону формат:</strong><br>
+                                ХХХ ХХХХХХХ (Код оператора + номер телефону).<br>
+                                (Наприклад: 093 0000000).
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin: 16px 0; text-align: left;">
+                        <label style="display: flex; align-items: flex-start; gap: 10px; cursor: pointer; font-size: 14px; line-height: 1.4;">
+                            <input type="checkbox" id="terms-checkbox" style="margin-top: 3px;">
+                            <span>Я приймаю умови “<a href="https://oferta.ria.com/auto" target="_blank" style="color: #256799; text-decoration: none;">Правочин про надання рекламних послуг</a>”</span>
+                        </label>
+                    </div>
+
+                    <p style="font-size: 13px; color: #666666; line-height: 1.4; text-align: left; margin-bottom: 20px;">
+                        Ваші персональні дані будуть оброблені та захищені згідно до <a href="https://www.ria.com/uk/offert/gdpr/" target="_blank" style="color: #256799; text-decoration: none;">Політики приватності</a>
+                    </p>
+
+                    <button type="submit" id="submit-reg-btn" class="btn-primary disabled" disabled style="width: 100%; background-color: #f3f3f3; color: #bcbcbc; cursor: default;">Продовжити</button>
+                </form>
+
+                <div class="social-buttons" style="margin-top: 20px; display: flex; flex-direction: column; gap: 12px;">
+                    <a href="#" class="social-btn google disabled">
+                        <img src="{% static 'auto_ria_1/images/profile/google-svgrepo-com.svg' %}" alt="Google" />
+                        <span>Увійти через Google</span>
+                    </a>
+                    <a href="#" class="social-btn telegram disabled">
+                        <img src="{% static 'auto_ria_1/images/profile/telegram-logo-svgrepo-com.svg' %}" alt="Telegram" />
+                        <span>Увійти через Telegram</span>
+                    </a>
+                    <a href="#" class="social-btn diia disabled">
+                        <img src="{% static 'auto_ria_1/images/profile/Дія (Solid).svg' %}" alt="Дія" />
+                        <span>Увійти через Дія</span>
+                    </a>
+                </div>
+
+                <p class="register-link" id="go-to-login-btn" style="cursor: pointer; margin: 24px 0 16px 0;">Вже зареєстровані?</p>
+
+                <hr style="border: none; border-top: 1px solid #dddddd; margin: 20px 0;">
+
+                <div style="text-align: center; margin-bottom: 24px;">
+                    <p style="font-size: 13px; color: #888888; line-height: 1.4; margin-bottom: 12px;">
+                        Зареєструвавшись, Ви зможeте користуватися<br><span style="color: #888888;">послугами сайтів:</span>
+                    </p>
+                    <div style="display: flex; align-items: center; justify-content: center; gap: 12px;">
+                        <span style="display: inline-flex; align-items: center; transform: scale(0.85);"><img src="{% static 'auto_ria_1/images/ria_logos/ria_logo.svg' %}" style="width: 29px; height: 22px; object-fit: contain;" alt=""></span>
+                        <span style="display: inline-flex; align-items: center; transform: scale(0.85);"><img src="{% static 'auto_ria_1/images/ria_logos/ria_auto.svg' %}" style="width: 72px; height: 22px; object-fit: contain;" alt=""></span>
+                        <span style="display: inline-flex; align-items: center; transform: scale(0.85);"><img src="{% static 'auto_ria_1/images/ria_logos/ria_dim.svg' %}" style="width: 72px; height: 22px; object-fit: contain;" alt=""></span>
+                        <span style="display: inline-flex; align-items: center; transform: scale(0.85);"><img src="{% static 'auto_ria_1/images/ria_logos/ria_agro.svg' %}" style="width: 72px; height: 22px; object-fit: contain;" alt=""></span>
+                    </div>
+                </div>
+
+                <div class="support-block">
+                    <p class="support-title">Виникли питання?</p>
+                    <p class="support-subtitle">Служба турботи про користувачів:</p>
+                    <div class="support-phones">
+                        <img src="{% static 'auto_ria_1/images/profile/smartphone.svg' %}" alt="phone" class="phone-icon">
+                        <span>(067) 431-82-29, (093) 170-77-40,<br>(050) 416-86-88, 0-800-21-00-12,<br>(0432) 503-100</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <div style="width: 100%;">
+            {% include 'auto_ria_1/profile/upper_footer.html' %}
+        </div>
+
+    </div>
+        {% include 'auto_ria_1/profile/footer.html' %}
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+    var pwd = document.getElementById('id_password');
+    var eyeIcon = document.getElementById('eye-icon');
+    var showSrc = "{% static 'auto_ria_1/images/profile/show.svg' %}";
+    var hideSrc = "{% static 'auto_ria_1/images/profile/hide.svg' %}";
+
+    if (pwd && eyeIcon) {
+        eyeIcon.addEventListener('click', function(){
+            var isHidden = pwd.type === 'password';
+            pwd.type = isHidden ? 'text' : 'password';
+            eyeIcon.src = isHidden ? showSrc : hideSrc;
+            eyeIcon.setAttribute('aria-pressed', isHidden ? 'true' : 'false');
+        });
+        eyeIcon.addEventListener('keydown', function(e){
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                eyeIcon.click();
+            }
+        });
+    }
+
+    var loginWindow = document.getElementById('login-window');
+    var registerWindow = document.getElementById('register-window');
+    var goToRegisterBtn = document.getElementById('go-to-register-btn');
+    var goToLoginBtn = document.getElementById('go-to-login-btn');
+    var miniProfileTrigger = document.getElementById('mini-profile-trigger');
+
+    function showLogin() {
+        if (loginWindow && registerWindow) {
+            registerWindow.style.display = 'none';
+            loginWindow.style.display = 'block';
+        }
+    }
+
+    function showRegister() {
+        if (loginWindow && registerWindow) {
+            loginWindow.style.display = 'none';
+            registerWindow.style.display = 'block';
+        }
+    }
+
+    if (window.location.hash === '#login') {
+        showLogin();
+    }
+
+    if (goToRegisterBtn) {
+        goToRegisterBtn.onclick = function(e) {
+            e.preventDefault();
+            showRegister();
+        };
+    }
+
+    if (goToLoginBtn) {
+        goToLoginBtn.onclick = function(e) {
+            e.preventDefault();
+            showLogin();
+        };
+    }
+
+    if (miniProfileTrigger) {
+        miniProfileTrigger.addEventListener('click', function(e) {
+            showLogin();
+            window.location.hash = 'login';
+        });
+    }
+
+    var termsCheckbox = document.getElementById('terms-checkbox');
+    var submitRegBtn = document.getElementById('submit-reg-btn');
+
+    if (termsCheckbox && submitRegBtn && registerWindow) {
+        termsCheckbox.addEventListener('change', function() {
+            var socialButtons = registerWindow.querySelectorAll('.social-btn');
+            if (this.checked) {
+                submitRegBtn.classList.remove('disabled');
+                submitRegBtn.removeAttribute('disabled');
+                submitRegBtn.style.backgroundColor = '#4caf50';
+                submitRegBtn.style.color = '#ffffff';
+                submitRegBtn.style.cursor = 'pointer';
+                submitRegBtn.style.pointerEvents = 'auto';
+                
+                socialButtons.forEach(function(btn) {
+                    btn.classList.remove('disabled');
+                    btn.style.pointerEvents = 'auto';
+                });
+            } else {
+                submitRegBtn.classList.add('disabled');
+                submitRegBtn.setAttribute('disabled', 'true');
+                submitRegBtn.style.backgroundColor = '#f3f3f3';
+                submitRegBtn.style.color = '#bcbcbc';
+                submitRegBtn.style.cursor = 'default';
+                submitRegBtn.style.pointerEvents = 'none';
+                
+                socialButtons.forEach(function(btn) {
+                    btn.classList.add('disabled');
+                    btn.style.pointerEvents = 'none';
+                });
+            }
+        });
+    }
+});
+</script>
+{% endblock %}

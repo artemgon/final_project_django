@@ -1,0 +1,74 @@
+{% load static %}
+<header class="main-header">
+    <div class="header-container">
+        <div class="logo">
+            <a href="{% url 'home' %}" class="logo-link">
+                <img src="{% static 'auto_ria_1/images/header/logo.svg' %}" alt="Auto.Ria" class="logo-img">
+            </a>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="#">Вживані авто</a>
+            <a href="#">Нові авто</a>
+            
+            <div class="nav-item-dropdown">
+                <a href="#" class="dropdown-toggle">
+                    Все для авто
+                    <i class="fa-solid fa-chevron-down logo-chevron"></i> 
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a href="#">Каталог СТО</a></li>
+                    <li><a href="#">Автозапчастини на RIA.com</a></li>
+                    <li><a href="#">16 видів перевірок на AUTO.RIA</a></li>
+                    <li><a href="#">Перевірка по номеру авто та VIN-коду</a></li>
+                    <li><a href="#">Підрахунок середньої ціни авто</a></li>
+                    <li><a href="#">Митний калькулятор</a></li>
+                    <li><a href="#">Авто з пробігом від Автодилерів</a></li>
+                    <li><a href="#">Авто з-за кордону</a></li>
+                    <li><a href="#">Відгуки про авто</a></li>
+                    <li><a href="#">Фінансування авто на AUTO.RIA</a></li>
+                    <li><a href="#">Новини про авто</a></li>
+                    <li><a href="#">Переєструвати ТЗ через Дію</a></li>
+                </ul>
+            </div>
+
+            <a href="#">GARAGE AUTO.RIA</a>
+            <a href="#">Підтримка 24/7</a>
+        </nav>
+
+        <div class="header-icons">
+            <a href="#" class="icon-link" title="Пошук">
+                <img src="{% static 'auto_ria_1/images/header/search.svg' %}" alt="Пошук" class="custom-icon">
+                <span class="badge-new">NEW</span>
+            </a>
+
+            <a href="#" class="icon-link" title="Улюблені">
+                <img src="{% static 'auto_ria_1/images/header/like.svg' %}" alt="Улюблені" class="custom-icon">
+            </a>
+
+            <a href="{% url 'profile_create' %}" class="icon-link" title="Особистий кабінет">
+                <img src="{% static 'auto_ria_1/images/header/profile.svg' %}" alt="Кабінет" class="custom-icon">
+                <span class="badge-dot"></span>
+            </a>
+        </div>
+
+        <div class="header-buttons">
+            <a href="#" class="btn-add-auto">
+                <img src="{% static 'auto_ria_1/images/header/plus.svg' %}" alt="+" class="btn-icon">
+                Продати авто
+            </a>
+        </div>
+    </div>
+
+    <div class="header-bottom-bar">
+        <div class="top-bar-container">
+            <a href=
+            "https://auto.ria.com/uk/auto-for-zsu
+            /?utm_source=main_page&utm_medium=message&utm_campaign=autoforzsu1&r_audience=web&r_source=main_page&r_medium=message&r_campaign=autoforzsu1"
+             target="_blank" class="donate-link">
+                <img src="{% static 'auto_ria_1/images/header/flag.svg' %}" alt="Прапор України" class="donate-flag-img">
+                <span class="donate-text">Донат до донату – автівка на фронт! Подвоїмо кожну гривню!</span>
+            </a>
+        </div>
+    </div>
+</header>

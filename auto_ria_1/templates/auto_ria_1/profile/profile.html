@@ -1,0 +1,469 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUTO.RIA™ — Особистий кабінет</title>
+    <link rel="stylesheet" href="{% static 'auto_ria_1/css/page.css' %}">
+    <link rel="shortcut icon" href="{% static 'auto_ria_1/images/title/favicon.ico' %}" type="image/x-icon">
+</head>
+<body class="profile-logged-in-body">
+
+    {% include 'auto_ria_1/profile/top_mini_header.html' %}
+    {% include 'auto_ria_1/profile/header_profile.html' %}
+
+    <div class="profile-page">
+
+        <div class="profile-header-divider" aria-hidden="true"></div>
+
+        <div class="profile-container profile-cabinet-shell">
+            <div class="profile-cabinet-title">Особистий кабінет</div>
+
+            <div class="profile-cabinet-layout">
+                <aside class="profile-left-column">
+                    <section class="profile-panel profile-panel-primary">
+                        <div class="profile-user-avatar">
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/user-circle-svgrepo-com.svg' %}" alt="User avatar">
+                        </div>
+
+                        <div class="profile-user-copy">
+                            <div class="profile-user-name-row">
+                                <span class="profile-user-name">{{ user.get_full_name|default:user.username }}</span>
+                            </div>
+
+                            <div class="profile-user-meta">
+                                <span class="profile-user-id">ID <span class="profile-random-id" data-random-user-id>00000000</span></span>
+                                <span class="profile-meta-separator" aria-hidden="true">•</span>
+                                <a href="#" class="profile-user-rating">25 рейтинг</a>
+                            </div>
+
+                            <div class="profile-user-phone">+38 (097) 249 51 77</div>
+                        </div>
+
+                        <div class="profile-user-action">
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/svgexport-14.svg' %}" alt="Edit profile">
+                        </div>
+                    </section>
+
+                    <section class="profile-panel profile-panel-secondary">
+                        <div class="profile-balance-head">
+                            <div class="profile-balance-copy">
+                                <p class="profile-section-label">Особистий рахунок</p>
+                                <div class="profile-balance-amount">0 грн</div>
+                            </div>
+
+                            <a href="#" class="profile-topup-btn">Поповнити</a>
+                        </div>
+
+                        <div class="profile-lock-links">
+                            <a href="#" class="profile-lock-link">
+                                <img src="{% static 'auto_ria_1/images/profile/left-panel/lock-keyhole-svgrepo-com.svg' %}" alt="Lock">
+                                <span>Авторизуватись через Дію</span>
+                            </a>
+                            <a href="#" class="profile-lock-link">
+                                <img src="{% static 'auto_ria_1/images/profile/left-panel/lock-keyhole-svgrepo-com.svg' %}" alt="Lock">
+                                <span>Авторизуватись через BankID</span>
+                            </a>
+                        </div>
+                    </section>
+
+                    <nav class="profile-sidebar-nav" aria-label="Розділи особистого кабінету">
+                        <a href="#" class="profile-sidebar-action">
+                            <img src="{% static 'auto_ria_1/images/profile/plus-add-svgrepo-com.svg' %}" alt="Add listing">
+                            <span>Додати оголошення</span>
+                        </a>
+
+                        <a href="#" class="profile-sidebar-link">
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/zbir_na_avto.svg' %}" alt="Збір на авто для ЗСУ">
+                            <span>Збір на авто для ЗСУ</span>
+                        </a>
+
+                        <a href="#" class="profile-sidebar-link is-active">
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/osobystiy_kabinet.svg' %}" alt="Особистий кабінет">
+                            <span>Особистий кабінет</span>
+                        </a>
+
+                        <a href="#" class="profile-sidebar-link">
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/moiy_ogoloshenya.svg' %}" alt="Мої оголошення">
+                            <span>Мої оголошення</span>
+                        </a>
+
+                        <a href="#" class="profile-sidebar-link">
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/miy_garaz.svg' %}" alt="Мій Гараж">
+                            <span>Мій Гараж</span>
+                            <span class="profile-sidebar-badge">NEW</span>
+                        </a>
+
+                        <a href="#" class="profile-sidebar-link has-chevron">
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/moiy_perevirky_avto.svg' %}" alt="Мої перевірки авто">
+                            <span>Мої перевірки авто</span>
+                            <span class="profile-sidebar-chevron">⌄</span>
+                        </a>
+
+                        <a href="#" class="profile-sidebar-link has-chevron">
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/spovishenya.svg' %}" alt="Сповіщення">
+                            <span>Сповіщення</span>
+                            <span class="profile-sidebar-count">12</span>
+                            <span class="profile-sidebar-chevron">⌄</span>
+                        </a>
+
+                        <a href="#" class="profile-sidebar-link has-chevron">
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/avto-poshuk.svg' %}" alt="Пошук авто">
+                            <span>Пошук авто</span>
+                            <span class="profile-sidebar-chevron">⌄</span>
+                        </a>
+
+                        <a href="#" class="profile-sidebar-link">
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/obrane.svg' %}" alt="Обране">
+                            <span>Обране</span>
+                        </a>
+
+                        <a href="#" class="profile-sidebar-link">
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/moyi_pidpysku.svg' %}" alt="Мої підписки">
+                            <span>Мої підписки</span>
+                        </a>
+
+                        <a href="#" class="profile-sidebar-link">
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/chat.svg' %}" alt="Чат">
+                            <span>Чат</span>
+                        </a>
+
+                        <a href="#" class="profile-sidebar-link has-chevron">
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/moyi_rachynki.svg' %}" alt="Мої рахунки і картки">
+                            <span>Мої рахунки і картки</span>
+                            <span class="profile-sidebar-chevron">⌄</span>
+                        </a>
+
+                        <a href="#" class="profile-sidebar-link">
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/rozrahynok_vartosti.svg' %}" alt="Розрахунок вартості авто">
+                            <span>Розрахунок вартості авто</span>
+                        </a>
+
+                        <a href="#" class="profile-sidebar-link">
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/moyi_dosyagnena.svg' %}" alt="Мої досягнення Інтернет-інспектора">
+                            <span>Мої досягнення Інтернет-інспектора</span>
+                        </a>
+
+                        <a href="#" class="profile-sidebar-link">
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/moyi_vidgyku.svg' %}" alt="Мої відгуки">
+                            <span>Мої відгуки</span>
+                        </a>
+
+                        <a href="#" class="profile-sidebar-link">
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/mobilny_dodatok.svg' %}" alt="Мобільний додаток">
+                            <span>Мобільний додаток</span>
+                        </a>
+
+                        <a href="#" class="profile-sidebar-link profile-sidebar-divider-link">
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/nalashtyvania.svg' %}" alt="Налаштування">
+                            <span>Налаштування</span>
+                        </a>
+
+                        <a href="{% url 'account_logout' %}" class="profile-sidebar-link profile-sidebar-divider-link">
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/vychid.svg' %}" alt="Вихід">
+                            <span>Вихід</span>
+                        </a>
+                    </nav>
+                </aside>
+
+                <section class="profile-right-column">
+                    <div class="profile-slider-shell" data-profile-slider>
+                        <button class="profile-slider-close" type="button" aria-label="Закрити банер">×</button>
+                        <button class="profile-slider-arrow profile-slider-arrow-prev" type="button" aria-label="Попередній слайд">‹</button>
+                        <button class="profile-slider-arrow profile-slider-arrow-next" type="button" aria-label="Наступний слайд">›</button>
+
+                        <div class="profile-slider-viewport">
+                            <div class="profile-slider-track">
+                                <article class="profile-slider-slide is-active">
+                                    <img src="{% static 'auto_ria_1/images/profile/slide-element/prodaty_tovary.png' %}" alt="Продаєте товари або послугу?">
+                                </article>
+                                <article class="profile-slider-slide">
+                                    <img src="{% static 'auto_ria_1/images/profile/slide-element/avto_dla_zsu.png' %}" alt="Зберемо разом на авто для ЗСУ">
+                                </article>
+                                <article class="profile-slider-slide">
+                                    <img src="{% static 'auto_ria_1/images/profile/slide-element/merch.png' %}" alt="AUTO.RIA мерч-шоп">
+                                </article>
+                                <article class="profile-slider-slide">
+                                    <img src="{% static 'auto_ria_1/images/profile/slide-element/avto-dostupnishi.png' %}" alt="Авто доступніші, ніж здається">
+                                </article>
+                                <article class="profile-slider-slide">
+                                    <img src="{% static 'auto_ria_1/images/profile/slide-element/pereoforlmliy.png' %}" alt="Переоформлюй авто через Дію">
+                                </article>
+                                <article class="profile-slider-slide">
+                                    <img src="{% static 'auto_ria_1/images/profile/slide-element/jak_dbayesh.png' %}" alt="Як дбаєш, так і маєш">
+                                </article>
+                            </div>
+                        </div>
+
+                        <div class="profile-slider-dots" aria-label="Індикатори слайдів">
+                            <button type="button" class="profile-slider-dot is-active" aria-label="Слайд 1"></button>
+                            <button type="button" class="profile-slider-dot" aria-label="Слайд 2"></button>
+                            <button type="button" class="profile-slider-dot" aria-label="Слайд 3"></button>
+                            <button type="button" class="profile-slider-dot" aria-label="Слайд 4"></button>
+                            <button type="button" class="profile-slider-dot" aria-label="Слайд 5"></button>
+                            <button type="button" class="profile-slider-dot" aria-label="Слайд 6"></button>
+                        </div>
+                    </div>
+
+                    <div class="profile-right-stack">
+                        <section class="profile-info-section profile-info-notifications">
+                            <div class="profile-info-head">
+                                <div class="profile-info-title-wrap">
+                                    <img src="{% static 'auto_ria_1/images/profile/left-panel/spovishenya.svg' %}" alt="Сповіщення" class="profile-info-icon">
+                                    <h2>Сповіщення</h2>
+                                    <span class="profile-info-badge">+0</span>
+                                </div>
+                            </div>
+
+                            <div class="profile-notification-list">
+                                <article class="profile-notification-item">
+                                    <div class="profile-notification-main">
+                                        <span class="profile-notification-mark">!</span>
+                                        <div>
+                                            <strong>Продавець не бере трубку?</strong>
+                                            <div class="profile-notification-date">25 черв 26</div>
+                                        </div>
+                                    </div>
+                                    <span class="profile-notification-chevron">⌄</span>
+                                </article>
+
+                                <article class="profile-notification-item">
+                                    <div class="profile-notification-main">
+                                        <span class="profile-notification-mark">!</span>
+                                        <div>
+                                            <strong>Збережіть найцікавіше 🚘 з переглянутого</strong>
+                                            <div class="profile-notification-date">23 черв 26</div>
+                                        </div>
+                                    </div>
+                                    <span class="profile-notification-chevron">⌄</span>
+                                </article>
+
+                                <article class="profile-notification-item is-open">
+                                    <div class="profile-notification-main">
+                                        <span class="profile-notification-mark">!</span>
+                                        <div>
+                                            <strong>Будьте в курсі змін 🤩</strong>
+                                            <div class="profile-notification-date">21 черв 26</div>
+                                            <p>Додайте Mercedes-Benz EQE SUV в Обране 💗</p>
+                                            <a href="#" class="profile-notification-btn">Додати в Обране</a>
+                                        </div>
+                                    </div>
+                                    <span class="profile-notification-chevron is-up">⌃</span>
+                                </article>
+                            </div>
+
+                            <a href="#" class="profile-outline-btn">Переглянути усі сповіщення →</a>
+                        </section>
+
+                        <section class="profile-info-section">
+                            <div class="profile-section-heading-row">
+                                <img src="{% static 'auto_ria_1/images/profile/left-panel/obrane.svg' %}" alt="Обране" class="profile-info-icon">
+                                <h2>Обране</h2>
+                            </div>
+                            <p class="profile-section-text">Швидкий доступ до збережених авто</p>
+                            <a href="#" class="profile-outline-btn">Перейти до пошуку автомобілів</a>
+                        </section>
+
+                        <section class="profile-info-section profile-columns-section">
+                            <div class="profile-section-heading-row">
+                                <img src="{% static 'auto_ria_1/images/profile/left-panel/osobystiy_kabinet.svg' %}" alt="AUTO.RIA про автомобілі" class="profile-info-icon">
+                                <h2>AUTO.RIA про автомобілі</h2>
+                            </div>
+                            <div class="profile-columns-grid">
+                                <div class="profile-link-column">
+                                    <a href="#">Тест-драйви</a>
+                                    <a href="#">Порівняння авто</a>
+                                </div>
+                                <div class="profile-link-column">
+                                    <a href="#">Відгуки про авто</a>
+                                    <a href="#">Автомобільні новини</a>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="profile-info-section">
+                            <div class="profile-section-heading-row">
+                                <img src="{% static 'auto_ria_1/images/profile/left-panel/avto-poshuk.svg' %}" alt="Останні пошуки" class="profile-info-icon">
+                                <h2>Останні пошуки</h2>
+                            </div>
+                            <div class="profile-recent-searches">
+                                <a href="#">SEAT Ibiza <span class="profile-recent-badge">+400</span></a>
+                                <a href="#">Geely MK, 2011 - 2011 рр. <span class="profile-recent-badge">+29</span></a>
+                            </div>
+                        </section>
+
+                        <section class="profile-info-section profile-subscription-section">
+                            <div class="profile-section-heading-row">
+                                <img src="{% static 'auto_ria_1/images/profile/left-panel/moyi_pidpysku.svg' %}" alt="Підписка" class="profile-info-icon">
+                                <h2>Підписка</h2>
+                            </div>
+                            <p class="profile-section-text">Створюйте підписки і отримуйте свіжі оголошення, автоновини і онлайн-журнал</p>
+                            <a href="#" class="profile-outline-btn">Налаштувати підписку</a>
+                        </section>
+
+                        <section class="profile-info-section profile-columns-section">
+                            <div class="profile-section-heading-row">
+                                <img src="{% static 'auto_ria_1/images/profile/left-panel/miy_garaz.svg' %}" alt="AUTO.RIA.com для Вашого бізнесу" class="profile-info-icon">
+                                <h2>AUTO.RIA.com для Вашого бізнесу</h2>
+                            </div>
+                            <div class="profile-columns-grid profile-business-grid">
+                                <div class="profile-link-column">
+                                    <a href="#">Автосалони</a>
+                                    <a href="#">Мотосалони</a>
+                                    <a href="#">Автодилери</a>
+                                    <a href="#">Авто на замовлення</a>
+                                </div>
+                                <div class="profile-link-column">
+                                    <a href="#">Автовикуп</a>
+                                    <a href="#">Автомийки</a>
+                                    <a href="#">Автосервіси</a>
+                                    <a href="#">Магазини автозапчастин</a>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="profile-idea-card">
+                            <div>
+                                <p>Є ідея, як покращити AUTO.RIA, DIM.RIA та RIA.com?</p>
+                                <a href="#">Поділіться нею тут! ›</a>
+                            </div>
+                            <img src="{% static 'auto_ria_1/images/profile/left-panel/nalashtyvania.svg' %}" alt="Idea">
+                        </section>
+
+                        <section class="profile-rating-block">
+                            <p>Оцініть, чи зручно користуватись<br>Особистим кабінетом?</p>
+                            <div class="profile-rating-stars">
+                                <span>☆</span><span>☆</span><span>☆</span><span>☆</span><span>☆</span><span>☆</span><span>☆</span><span>☆</span><span>☆</span><span>☆</span>
+                            </div>
+                            <div class="profile-rating-scale"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span></div>
+                        </section>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <footer class="main-profile-footer">
+            <div class="profile-upper-footer-bg">
+                {% include 'auto_ria_1/profile/upper_footer.html' %}
+            </div>
+            {% include 'auto_ria_1/profile/footer.html' %}
+        </footer>
+
+    </div>
+
+    <script>
+        (function () {
+            var idNode = document.querySelector('[data-random-user-id]');
+            if (!idNode) {
+                return;
+            }
+
+            var randomId = Math.floor(10000000 + Math.random() * 90000000);
+            idNode.textContent = String(randomId);
+        })();
+
+        (function () {
+            var slider = document.querySelector('[data-profile-slider]');
+            if (!slider) {
+                return;
+            }
+
+            var slides = Array.prototype.slice.call(slider.querySelectorAll('.profile-slider-slide'));
+            var dots = Array.prototype.slice.call(slider.querySelectorAll('.profile-slider-dot'));
+            var prevButton = slider.querySelector('.profile-slider-arrow-prev');
+            var nextButton = slider.querySelector('.profile-slider-arrow-next');
+            var currentIndex = 0;
+            var intervalId = null;
+
+            function render(index) {
+                currentIndex = (index + slides.length) % slides.length;
+                slides.forEach(function (slide, slideIndex) {
+                    slide.classList.toggle('is-active', slideIndex === currentIndex);
+                });
+                dots.forEach(function (dot, dotIndex) {
+                    dot.classList.toggle('is-active', dotIndex === currentIndex);
+                });
+            }
+
+            function next() {
+                render(currentIndex + 1);
+            }
+
+            function prev() {
+                render(currentIndex - 1);
+            }
+
+            if (prevButton) {
+                prevButton.addEventListener('click', prev);
+            }
+
+            if (nextButton) {
+                nextButton.addEventListener('click', next);
+            }
+
+            dots.forEach(function (dot, index) {
+                dot.addEventListener('click', function () {
+                    render(index);
+                });
+            });
+
+            render(0);
+            intervalId = window.setInterval(next, 5000);
+
+            slider.addEventListener('mouseenter', function () {
+                if (intervalId) {
+                    window.clearInterval(intervalId);
+                }
+            });
+
+            slider.addEventListener('mouseleave', function () {
+                intervalId = window.setInterval(next, 5000);
+            });
+        })();
+
+        (function () {
+            var ratingBlock = document.querySelector('.profile-rating-stars');
+            if (!ratingBlock) {
+                return;
+            }
+
+            var stars = Array.prototype.slice.call(ratingBlock.querySelectorAll('span'));
+            if (!stars.length) {
+                return;
+            }
+
+            function clearHover() {
+                stars.forEach(function (star) {
+                    star.classList.remove('is-hovered', 'is-selected');
+                });
+            }
+
+            function paint(index, className) {
+                stars.forEach(function (star, starIndex) {
+                    star.classList.toggle(className, starIndex <= index);
+                });
+            }
+
+            stars.forEach(function (star, index) {
+                star.addEventListener('mouseenter', function () {
+                    clearHover();
+                    paint(index, 'is-hovered');
+                });
+
+                star.addEventListener('click', function () {
+                    clearHover();
+                    paint(index, 'is-selected');
+                });
+            });
+
+            ratingBlock.addEventListener('mouseleave', function () {
+                stars.forEach(function (star) {
+                    star.classList.remove('is-hovered');
+                });
+            });
+        })();
+    </script>
+
+</body>
+</html>

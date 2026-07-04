@@ -1,0 +1,248 @@
+{% extends 'auto_ria_1/home/base.html' %}
+{% load static %}
+
+{% block title %} AUTO.RIA™ —  Автобазар №1, купити та продати перевірене авто легко! {% endblock %}
+
+{% block content %}
+    <section class="home-search-band">
+        <div class="home-main-wrap home-main-wrap-band">
+            <section class="home-search-panel">
+            <h1>Знаємо, бо перевірили</h1>
+
+            <div class="home-search-tabs" role="tablist" aria-label="Фільтр типу пошуку">
+                <button class="is-active" type="button">Всі</button>
+                <button type="button">Вживані</button>
+                <button type="button">Нові</button>
+                <button type="button">Під пригон</button>
+            </div>
+
+            <div class="home-select-grid">
+                <button class="home-select-field has-label" type="button">
+                    <span class="home-field-label">Тип транспорту</span>
+                    <span class="home-field-value">Легкові</span>
+                    <img src="{% static 'auto_ria_1/images/home/down_arrow.svg' %}" alt="Down arrow">
+                </button>
+
+                <button class="home-select-field" type="button">
+                    <span class="home-field-value">Марка, Модель</span>
+                    <img src="{% static 'auto_ria_1/images/home/down_arrow.svg' %}" alt="Down arrow">
+                </button>
+
+                <button class="home-select-field" type="button">
+                    <span class="home-field-value">Рік випуску</span>
+                    <img src="{% static 'auto_ria_1/images/home/down_arrow.svg' %}" alt="Down arrow">
+                </button>
+
+                <button class="home-select-field" type="button">
+                    <span class="home-field-value">Вартість</span>
+                    <img src="{% static 'auto_ria_1/images/home/down_arrow.svg' %}" alt="Down arrow">
+                </button>
+
+                <button class="home-select-field" type="button">
+                    <span class="home-field-value">Регіон</span>
+                    <img src="{% static 'auto_ria_1/images/home/down_arrow.svg' %}" alt="Down arrow">
+                </button>
+
+                <button class="home-select-field" type="button">
+                    <span class="home-field-value">Пальне</span>
+                    <img src="{% static 'auto_ria_1/images/home/down_arrow.svg' %}" alt="Down arrow">
+                </button>
+
+                <button class="home-select-field" type="button">
+                    <span class="home-field-value">Коробка передач</span>
+                    <img src="{% static 'auto_ria_1/images/home/down_arrow.svg' %}" alt="Down arrow">
+                </button>
+            </div>
+
+                <div class="home-search-actions">
+                    <button type="button" class="home-search-btn">Шукати</button>
+                    <button type="button" class="home-advanced-btn">Розширений пошук</button>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <div class="home-main-wrap home-main-wrap-content">
+
+        <section class="home-carousel-section" data-carousel>
+            <div class="home-carousel-head">
+                <h2>Продовжити пошук</h2>
+                <div class="home-carousel-controls">
+                    <button type="button" class="home-carousel-arrow prev" aria-label="Попередні бренди">‹</button>
+                    <button type="button" class="home-carousel-arrow next" aria-label="Наступні бренди">›</button>
+                </div>
+            </div>
+
+            <div class="home-carousel-viewport">
+                <div class="home-carousel-track home-brand-track">
+                    <article class="home-brand-card">
+                        <img src="{% static 'auto_ria_1/images/brands/seat-svgrepo-com.svg' %}" alt="SEAT">
+                        <div>
+                            <h3>SEAT Ibiza</h3>
+                            <p>Вся Україна</p>
+                        </div>
+                        <span class="home-count-pill">+148</span>
+                    </article>
+
+                    <article class="home-brand-card">
+                        <img src="{% static 'auto_ria_1/images/brands/daewoo-svgrepo-com.svg' %}" alt="Geely">
+                        <div>
+                            <h3>Geely MK 2011 - 2011 рр.</h3>
+                            <p>Вся Україна</p>
+                        </div>
+                        <span class="home-count-pill">+11</span>
+                    </article>
+
+                    <article class="home-brand-card">
+                        <img src="{% static 'auto_ria_1/images/brands/mini-alt-svgrepo-com.svg' %}" alt="Xiaomi">
+                        <div>
+                            <h3>Xiaomi SU7</h3>
+                            <p>Вся Україна</p>
+                        </div>
+                    </article>
+
+                    <article class="home-brand-card">
+                        <img src="{% static 'auto_ria_1/images/brands/bmw-svgrepo-com.svg' %}" alt="BMW">
+                        <div>
+                            <h3>BMW 3 Series</h3>
+                            <p>Вся Україна</p>
+                        </div>
+                        <span class="home-count-pill">+34</span>
+                    </article>
+
+                    <article class="home-brand-card">
+                        <img src="{% static 'auto_ria_1/images/brands/hyundai-svgrepo-com.svg' %}" alt="Hyundai">
+                        <div>
+                            <h3>Hyundai Elantra</h3>
+                            <p>Вся Україна</p>
+                        </div>
+                        <span class="home-count-pill">+20</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-carousel-section" data-carousel>
+            <div class="home-carousel-head">
+                <h2>Відеоповідомлення</h2>
+                <div class="home-carousel-controls">
+                    <button type="button" class="home-carousel-arrow prev" aria-label="Попередні відеоповідомлення">‹</button>
+                    <button type="button" class="home-carousel-arrow next" aria-label="Наступні відеоповідомлення">›</button>
+                </div>
+            </div>
+
+            <div class="home-carousel-viewport">
+                <div class="home-carousel-track home-video-track">
+                    <article class="home-video-item"><div class="home-video-ring"><img src="{% static 'auto_ria_1/images/video_message/sm.jpg' %}" alt="Mercedes-Benz"></div><h3>Mercedes-Ben...</h3></article>
+                    <article class="home-video-item"><div class="home-video-ring"><img src="{% static 'auto_ria_1/images/video_message/sm (1).jpg' %}" alt="Skoda Octavia"></div><h3>Skoda Octavia...</h3></article>
+                    <article class="home-video-item"><div class="home-video-ring"><img src="{% static 'auto_ria_1/images/video_message/sm (2).jpg' %}" alt="Volkswagen Golf"></div><h3>Volkswagen...</h3></article>
+                    <article class="home-video-item"><div class="home-video-ring"><img src="{% static 'auto_ria_1/images/video_message/sm (3).jpg' %}" alt="Hyundai Elantra"></div><h3>Hyundai Elantr...</h3></article>
+                    <article class="home-video-item"><div class="home-video-ring"><img src="{% static 'auto_ria_1/images/video_message/sm (4).jpg' %}" alt="Yamaha GTS"></div><h3>Yamaha GTS...</h3></article>
+                    <article class="home-video-item"><div class="home-video-ring"><img src="{% static 'auto_ria_1/images/video_message/sm (5).jpg' %}" alt="Kovi ADT 250"></div><h3>Kovi ADT 250...</h3></article>
+                    <article class="home-video-item"><div class="home-video-ring"><img src="{% static 'auto_ria_1/images/video_message/sm (6).jpg' %}" alt="Dodge Charger"></div><h3>Dodge Charger...</h3></article>
+                    <article class="home-video-item"><div class="home-video-ring"><img src="{% static 'auto_ria_1/images/video_message/sm (7).jpg' %}" alt="Mazda CX-5"></div><h3>Mazda CX-5...</h3></article>
+                    <article class="home-video-item"><div class="home-video-ring"><img src="{% static 'auto_ria_1/images/video_message/sm (8).jpg' %}" alt="Skoda Roomster"></div><h3>Skoda Roomst...</h3></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-carousel-section" data-carousel>
+            <div class="home-carousel-head">
+                <h2>Сьогодні на AUTO.RIA</h2>
+                <div class="home-carousel-controls">
+                    <button type="button" class="home-carousel-arrow prev" aria-label="Попередні новини">‹</button>
+                    <button type="button" class="home-carousel-arrow next" aria-label="Наступні новини">›</button>
+                </div>
+            </div>
+
+            <div class="home-carousel-viewport">
+                <div class="home-carousel-track home-news-track">
+                    <article class="home-news-card"><img src="{% static 'auto_ria_1/images/news/onovlenyi_katalog_prodavciv.png' %}" alt="Оновлений каталог"><div><h3>Оновлений каталог продавців</h3><p>Знаходьте продавців за вашими потребами</p></div></article>
+                    <article class="home-news-card"><img src="{% static 'auto_ria_1/images/news/yak_perevirae.png' %}" alt="Перевірка авто"><div><h3>Як AUTO.RIA перевіряє</h3><p>- історію продажів<br>- ДТП за кордоном<br>- технічний стан</p></div></article>
+                    <article class="home-news-card"><img src="{% static 'auto_ria_1/images/news/yaka_spravzhna.png' %}" alt="Справжня ціна авто"><div><h3>Яка справжня ціна авто? 💰</h3><p>Розрахуйте ринкову вартість за 1 хвилину. Або навіть менше 😊</p></div></article>
+                    <article class="home-news-card"><img src="{% static 'auto_ria_1/images/news/zberemo_razom.png' %}" alt="Авто для ЗСУ"><div><h3>Зберемо разом на авто для ЗСУ</h3><p>Донатьте, ми подвоїмо!</p></div></article>
+                    <article class="home-news-card"><img src="{% static 'auto_ria_1/images/news/publikyete_bezkoshtovno.png' %}" alt="Публікації"><div><h3>Публікуйте 🚗 безкоштовно!</h3><p>Скористайтесь можливістю, просто вказавши VIN-код ✅</p></div></article>
+                    <article class="home-news-card"><img src="{% static 'auto_ria_1/images/news/do_60_na_reklamy.png' %}" alt="Знижка на рекламу"><div><h3>До -60% на рекламу!</h3><p>Від 4 грн/день для авто до 3000$ з VIN-кодом</p></div></article>
+                    <article class="home-news-card"><img src="{% static 'auto_ria_1/images/news/vyizdna_perevirka.png' %}" alt="Виїзна перевірка"><div><h3>Виїзна перевірка</h3><p>Ми вийдемо і перевіримо авто для тебе</p></div></article>
+                    <article class="home-news-card"><img src="{% static 'auto_ria_1/images/news/otrimayte_financyvania.png' %}" alt="Фінансування"><div><h3>Отримайте фінансування 🚗</h3><p>Попереднє рішення вже протягом години з AUTO.RIA</p></div></article>
+                    <article class="home-news-card"><img src="{% static 'auto_ria_1/images/news/dyznaites_ne.png' %}" alt="Технічний стан"><div><h3>Дізнайтесь, не виходячи з дому</h3><p>Усе про технічний стан автомобіля</p></div></article>
+                    <article class="home-news-card"><img src="{% static 'auto_ria_1/images/news/merch.png' %}" alt="Мерч"><div><h3>Мерч для драйву, авто — для ЗСУ</h3><p>Ми запускаємо AUTO.RIA мерч-шоп 👕</p></div></article>
+                    <article class="home-news-card"><img src="{% static 'auto_ria_1/images/news/naybilshiy_vybir.png' %}" alt="Нові авто"><div><h3>Найбільший вибір нових авто</h3><p>В онлайн-автосалоні від AUTO.RIA</p></div></article>
+                    <article class="home-news-card"><img src="{% static 'auto_ria_1/images/news/bezlimit.png' %}" alt="Безліміт"><div><h3>Безліміт безкоштовних публікацій</h3><p>Публікації для авто до 3000$ з VIN-кодом</p></div></article>
+                    <article class="home-news-card"><img src="{% static 'auto_ria_1/images/news/avto_doztypnishi.png' %}" alt="Авто доступніші"><div><h3>Авто доступніші, ніж здається</h3><p>Купуйте сьогодні, платіть поступово</p></div></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-cars-section">
+            <div class="home-cars-head">
+                <h2>Рекомендовані автомобілі</h2>
+            </div>
+            
+            <div class="home-cars-grid">
+                {% for car in cars %}
+                    <article class="home-car-card">
+                        <div class="home-car-image">
+                            {% if car.image %}
+                                <img src="{{ car.image.url }}" alt="{{ car.brand }} {{ car.model }}">
+                            {% else %}
+                                <img src="{% static 'auto_ria_1/images/no-photo.jpg' %}" alt="Немає фото">
+                            {% endif %}
+                        </div>
+                        <div class="home-car-info">
+                            <h3 class="home-car-title">{{ car.brand }} {{ car.model }} {{ car.year }}</h3>
+                            <p class="home-car-price">${{ car.price }}</p>
+                            <p class="home-car-meta">⏱ {{ car.mileage }} тис. км {{ car.city }}</p>
+                        </div>
+                    </article>
+                {% empty %}
+                    <p class="home-no-cars">Наразі немає доступних автомобілів. Вони з'являться після додавання в адмінці.</p>
+                {% endfor %}
+            </div>
+        </section>
+
+        </div>
+            {% include 'auto_ria_1/profile/footer.html' %}
+    </div>
+
+    <script>
+        (function () {
+            var carousels = document.querySelectorAll('[data-carousel]');
+
+            carousels.forEach(function (carousel) {
+                var viewport = carousel.querySelector('.home-carousel-viewport');
+                var prev = carousel.querySelector('.home-carousel-arrow.prev');
+                var next = carousel.querySelector('.home-carousel-arrow.next');
+
+                if (!viewport || !prev || !next) {
+                    return;
+                }
+
+                function updateButtons() {
+                    var maxScroll = viewport.scrollWidth - viewport.clientWidth;
+                    prev.disabled = viewport.scrollLeft <= 1;
+                    next.disabled = viewport.scrollLeft >= maxScroll - 1;
+                }
+
+                function scrollByViewport(direction) {
+                    viewport.scrollBy({
+                        left: direction * (viewport.clientWidth - 80),
+                        behavior: 'smooth'
+                    });
+                }
+
+                prev.addEventListener('click', function () {
+                    scrollByViewport(-1);
+                });
+
+                next.addEventListener('click', function () {
+                    scrollByViewport(1);
+                });
+
+                viewport.addEventListener('scroll', updateButtons, { passive: true });
+                window.addEventListener('resize', updateButtons);
+                updateButtons();
+            });
+        })();
+    </script>
+{% endblock %}

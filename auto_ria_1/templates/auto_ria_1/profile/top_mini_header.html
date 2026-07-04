@@ -1,0 +1,27 @@
+{% load static %}
+<div class="top-mini-header">
+    <div class="mini-header-container">
+        <div class="mini-nav-left">
+            <a href="#" class="mini-nav-link">RIA.com</a>
+            <a href="/" class="mini-nav-link active-cars">Автомобілі</a>
+            <a href="#" class="mini-nav-link">Нерухомість</a>
+            <a href="#" class="mini-nav-link">Автозапчастини</a>
+            <a href="#" class="mini-nav-link zsu-link">
+                <img src="{% static 'auto_ria_1/images/header/flag.svg' %}" alt="flag">
+                <span>Збір на авто для ЗСУ</span>
+            </a>
+        </div>
+        <div class="mini-nav-right">
+            <a href="#" class="mini-icon-btn">
+                <img src="{% static 'auto_ria_1/images/profile/extra_header/like-svgrepo-com.svg' %}" alt="like">
+            </a>
+            <a href="#" class="mini-icon-btn">
+                <img src="{% static 'auto_ria_1/images/profile/extra_header/bell-svgrepo-com.svg' %}" alt="bell">
+            </a>
+            <a href="{% url 'profile_create' %}#login" class="mini-profile-btn" id="mini-profile-trigger">
+                <img src="{% static 'auto_ria_1/images/profile/extra_header/profile-circle-svgrepo-com.svg' %}" alt="profile">
+                <span>Увійти в кабінет</span>
+            </a>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,88 @@
+{% load static %}
+<header class="main-header profile-header">
+  <div class="header-container">
+    <div class="header-left">
+      <div class="logo">
+        <a href="/" class="logo-link">
+          <img src="{% static 'auto_ria_1/images/header/logo.svg' %}" alt="AUTO.RIA" class="header-logo">
+        </a>
+      </div>
+      <div class="header-banner-inline">
+        <div id="profile-banner-text" class="banner-text"></div>
+      </div>
+    </div>
+
+    <nav class="nav-menu">
+      <a href="#">Вживані авто</a>
+      <a href="#">Нові авто</a>
+      <a href="#">Новини</a>
+      <div class="nav-item-dropdown">
+        <a href="#" class="dropdown-toggle">Все для авто <img src="{% static 'auto_ria_1/images/profile/triangle-down-svgrepo-com.svg' %}" alt="chev" class="chev-img"></a>
+        <ul class="dropdown-menu">
+          <li class="col">
+            <div class="menu-group">
+              <div class="menu-heading">Ремонт авто</div>
+              <a href="#">Каталог СТО <span class="count">(100+)</span></a>
+              <a href="#">Автозапчастини на RIA.com <span class="count">(1 000 000+)</span></a>
+            </div>
+          </li>
+          <li class="col">
+            <div class="menu-group">
+              <div class="menu-heading">Всі послуги для авто</div>
+              <a href="#">Підрахунок середньої ціни авто</a>
+              <a href="#">Митний калькулятор</a>
+              <a href="#">Усе про перевірки на AUTO.RIA</a>
+              <a href="#">Перевірка по номеру авто та VIN-коду</a>
+              <a href="#">Перевірка авто на СТО</a>
+              <a href="#">Виїзна перевірка AUTO.RIA</a>
+              <a href="#">Фінансування авто на AUTO.RIA</a>
+            </div>
+          </li>
+          <li class="col">
+            <div class="menu-group">
+              <div class="menu-heading">Пошук автомобіля та автотоварів</div>
+              <a href="#">Авто з пробігом від Автодилерів</a>
+              <a href="#">Авто з-за кордону</a>
+              <a href="#">Відгуки про авто <span class="count">(110 000+)</span></a>
+              <a href="#">Аналітичний центр</a>
+              <a href="#">Ціни на пальне</a>
+              <a href="#">Все про електромобілі</a>
+              <a href="#">Порівняння електромобілів та гібридів</a>
+              <a href="#">GARAGE AUTO.RIA</a>
+              <a href="#">Перереєструвати ТЗ через Дію</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="header-icons">
+      <a href="#" class="btn-add-auto">
+        <img src="{% static 'auto_ria_1/images/profile/plus-svgrepo-com.svg' %}" alt="plus" class="btn-icon"> <span>Продати авто</span>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    (function(){
+      var phrases = [
+        'Донат до донату – автівка на фронт!',
+        'Замість тисячі слів! Донать на авто для ЗСУ',
+        'Донатьте на авто для ЗСУ, AUTO.RIA подвоїть будь-яку суму',
+        'Не вивозиш? А ЗСУ – так. І їм потрібне авто',
+        'Долучайся до збору, подвоїмо кожну гривню',
+        'Знаємо, бо перевірили'
+      ];
+      var idx = Math.floor(Math.random()*phrases.length);
+      var el = document.getElementById('profile-banner-text');
+      if(!el) return;
+      var text = phrases[idx];
+      if(idx !== 5){
+        // prepend blue flag image
+        el.innerHTML = '<img src="' + "{% static 'auto_ria_1/images/header/flag.svg' %}" + '" class="banner-flag" alt="flag"> <span class="banner-link">'+text+'</span>';
+      } else {
+        el.innerHTML = '<span class="banner-link">'+text+'</span>';
+      }
+    })();
+  </script>
+</header>
